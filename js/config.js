@@ -18,19 +18,19 @@
 
 const PAGE_CONFIG = {
   // Nome do filme (aparece em destaque no topo da página)
-  movieTitle: "Obsession",
+  movieTitle: "BACKROOMS",
 
   // Ano de lançamento
   movieYear: "2026",
 
   // Gênero(s), separados por "•"
-  movieGenre: "Terror • Suspense",
+  movieGenre: "Terror • Ficção • Suspense",
 
   // Duração do filme
-  movieDuration: "1h 48min",
+  movieDuration: "1h 40min",
 
   // Nota do filme (exibida ao lado da estrela ★)
-  movieRating: "7,0/10",
+  movieRating: "8,0/10",
 
   // Idiomas disponíveis
   movieLanguage: "🇧🇷 Dublado + Legendado",
@@ -46,7 +46,7 @@ const PAGE_CONFIG = {
   priceValue: 9.9,
 
   // Sinopse curta (recomendado: no máximo 3 linhas de texto)
-  synopsis: "Depois de fazer um desejo para conquistar a garota por quem é apaixonado, um jovem percebe que conseguiu exatamente o que queria. Mas o que parecia um sonho rapidamente se transforma em um pesadelo, revelando que alguns desejos têm um preço assustador.",
+  synopsis: "Um jovem cinegrafista desaparece após atravessar um lugar impossível de existir. Preso em um labirinto infinito de corredores amarelados e salas vazias, ele descobre que não está sozinho. Quanto mais tenta encontrar uma saída, mais percebe que algo o observa na escuridão.",
 
   // Link do checkout / página de pagamento
   // Troque "COLE_AQUI_O_LINK_DO_CHECKOUT" pelo link real
